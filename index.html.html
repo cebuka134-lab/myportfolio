@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="container">
+      <h3 class="heading">Login to your account</h3>
+      <div class="form">
+        <div>
+          <label><input type="text" /> Full name</label>
+        </div>
+        <div>
+          <label><input type="email" /> Email</label>
+        </div>
+        <div>
+          <label><input type="password" /> Password</label>
+        </div>
+
+        <button class="button"><a href="onlinetest3.html"> SUBMIT</a></button>
+        New here? Create Account
+      </div>
+    </div>
+    <style>
+      .form {
+        padding: 0px;
+        margin: 0px;
+        box-sizing: border-box;
+        font-family: sans-serif;
+      }
+      body {
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: #212121;
+      }
+
+      .container {
+        border: 1px solid #8d8d8d;
+        padding: 20px;
+        border-radius: 15px;
+        background-color: #fff;
+      }
+
+      .container .heading {
+        font-size: 1.3rem;
+        margin-bottom: 20px;
+        font-weight: bolder;
+        font-family: sans-serif;
+      }
+      .form {
+        max-width: 300px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+      }
+
+      button {
+        padding: 10px 20px;
+        font-size: 1rem;
+        text-transform: uppercase;
+        letter-spacing: 3px;
+        border-radius: 8px;
+        border: 1px solid #1034aa;
+        border-bottom: 1px solid #90c2ff;
+        background: #0034de;
+        color: white;
+        font-weight: bolder;
+        transition: all 0.2s ease;
+        box-shadow: 0px 2px 3px;
+      }
+.button:hover {
+  background-color: black;
+  
+}
+      .input-field {
+        position: relative;
+      }
+
+      .input-field label {
+        position: absolute;
+        color: #8d8d8d;
+        pointer-events: none;
+        background-color: transparent;
+        left: 15px;
+        transform: translateY(0.6rem);
+        transition: all 0.3s ease;
+      }
+      a {
+        color: white !important;
+        text-decoration: none;
+      }
+    </style>
+  </body>
+</html>
